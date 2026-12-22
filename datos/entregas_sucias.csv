@@ -1,0 +1,20 @@
+id_entrega,nombre,ciudad,regalo,cantidad,fecha_entrega,estado
+E01,Lucía,Madrid,peluche,1,2026-12-24,listo
+E02,Mateo, madrid ,coche de madera,2,24/12/2026,listo
+E03,Sofía,VALENCIA,libro,1,2026-12-24,pendiente
+E04,Hugo,València,balón,1,23-12-2026,en taller
+E05,Martina,Sevilla,puzzle,2,24/12/2026,listo
+E06,Leo,sevilla,tren,1,24-12-2026,pendiente
+E07,Valeria,Málaga,muñeca,1,2026/12/24,pendiente
+E08,Diego,MALAGA,patinete,-1,24/12/2026,en taller
+E09,Carmen,-,cuento,1,2026-12-24,listo
+E10,Pablo,Bilbao,bicicleta,1,31/02/2026,listo
+E11,Alba, bilbao,juego de mesa,3,24/12/2026,LISTO
+E12,Nora,Granada,N/A,1,2026-12-24,pendiente
+E13,Iker,granada,robot, 2 ,24/12/2026,en preparación
+E14,Julia,Zaragoza,cometa,1,2026-12-23,preparado
+E15,Álvaro,Zaragoza,dron,1,24/12/2026,listo
+E15,Álvaro,Zaragoza,dron,1,24/12/2026,listo
+E16,Emma,Santander,patines,1,2026-12-24,pendiente
+E16,Emma,Santander,patines,2,2026-12-24,pendiente
+E17,Bruno,Oviedo,tambor,1,24/12/2026,-

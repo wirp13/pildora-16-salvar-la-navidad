@@ -1,0 +1,18 @@
+id_entrega,nombre,ciudad,regalo,cantidad,fecha_entrega,estado,necesita_revision
+E01,Lucía,Madrid,peluche,1.0,2026-12-24,listo,False
+E02,Mateo,Madrid,coche de madera,2.0,2026-12-24,listo,False
+E03,Sofía,Valencia,libro,1.0,2026-12-24,pendiente,False
+E04,Hugo,Valencia,balón,1.0,2026-12-23,en taller,False
+E05,Martina,Sevilla,puzzle,2.0,2026-12-24,listo,False
+E06,Leo,Sevilla,tren,1.0,2026-12-24,pendiente,False
+E07,Valeria,Málaga,muñeca,1.0,2026-12-24,pendiente,False
+E08,Diego,Málaga,patinete,,2026-12-24,en taller,True
+E09,Carmen,,cuento,1.0,2026-12-24,listo,True
+E10,Pablo,Bilbao,bicicleta,1.0,,listo,True
+E11,Alba,Bilbao,juego de mesa,3.0,2026-12-24,listo,False
+E12,Nora,Granada,,1.0,2026-12-24,pendiente,True
+E13,Iker,Granada,robot,2.0,2026-12-24,en taller,False
+E14,Julia,Zaragoza,cometa,1.0,2026-12-23,listo,False
+E15,Álvaro,Zaragoza,dron,1.0,2026-12-24,listo,False
+E16,Emma,Santander,patines,2.0,2026-12-24,pendiente,False
+E17,Bruno,Oviedo,tambor,1.0,2026-12-24,,True

@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Píldora 16 · Salvar la Navidad — El taller de Papá Noel</title>
+<style>
+:root{--rojo:#C1272D;--verde:#1E6B4F;--nieve:#FFF9F0;--dorado:#D9A441;--reno:#7A4A2B;--oscuro:#0E3B2A}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--nieve);color:#2b2b2b}
+.guirnalda{height:14px;background:repeating-linear-gradient(90deg,var(--rojo) 0 14px,var(--nieve) 14px 28px,var(--verde) 28px 42px,var(--nieve) 42px 56px,var(--dorado) 56px 70px,var(--nieve) 70px 84px)}
+header{background:var(--rojo);color:var(--nieve);text-align:center;padding:2.2rem 1rem}
+h1{margin:.2rem 0;font-size:clamp(1.9rem,5vw,3.2rem)}.sub{font-size:1.2rem;max-width:760px;margin:.6rem auto}
+main{max-width:1020px;margin:auto;padding:1.2rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:1.2rem 0}
+.stat{background:#fff;border:3px solid var(--verde);border-radius:18px;padding:1rem;text-align:center}.stat b{display:block;font-size:2rem;color:var(--rojo)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.card{background:#fff;border-radius:18px;padding:1.2rem;border-top:10px solid var(--verde);box-shadow:0 4px 18px #0002}
+.card.roja{border-top-color:var(--rojo)}.card.dorada{border-top-color:var(--dorado)}
+a.btn{display:inline-block;background:var(--verde);color:#fff;padding:.7rem 1.1rem;border-radius:999px;text-decoration:none;font-weight:700;margin-top:.6rem}
+a.btn.rojo{background:var(--rojo)}pre{background:var(--oscuro);color:var(--nieve);padding:1.1rem;border-radius:16px;overflow:auto;font-size:1rem}
+footer{background:var(--verde);color:var(--nieve);text-align:center;padding:1.2rem;margin-top:2rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}td,th{padding:.7rem;border-bottom:1px solid #eee;text-align:left}
+</style></head><body><div class="guirnalda"></div>
+<header><div style="font-size:3rem">🎅🧝🦌</div><h1>Píldora 16 · Salvar la Navidad</h1>
+<p class="sub">El taller de Papá Noel: la lista de entregas de Nochebuena llegó sucia. Límpiala con Pandas en 40 minutos para que ningún regalo se quede sin salir.</p></header>
+<main>
+<section class="stats"><div class="stat"><b>19</b>entregas sucias</div><div class="stat"><b>17</b>lista final</div><div class="stat"><b>12</b>salen directas</div><div class="stat"><b>5</b>para revisión</div><div class="stat"><b>40 min</b>sesión corta</div></section>
+<h2>🎄 Material de la clase</h2><div class="grid">
+<article class="card"><h3>🧝 01 · Academia guiada</h3><p>Ejemplos pequeños y resueltos de cada función, para seguir con William.</p><a class="btn" href="https://colab.research.google.com/github/wirp13/pildora-16-salvar-la-navidad/blob/main/notebooks/01_academia_guiada.ipynb" target="_blank" rel="noopener">Abrir en Colab</a></article>
+<article class="card roja"><h3>✍️ 02 · Actividad en parejas</h3><p>7 misiones con elfos guía, pistas en dos niveles y comprobación automática por misión.</p><a class="btn rojo" href="https://colab.research.google.com/github/wirp13/pildora-16-salvar-la-navidad/blob/main/notebooks/02_actividad_salvar_navidad.ipynb" target="_blank" rel="noopener">Abrir en Colab</a></article>
+<article class="card dorada"><h3>🔑 03 · Soluciones explicadas</h3><p>Para consultar después de intentarlo: código completo y porqué de cada decisión.</p><a class="btn" href="https://colab.research.google.com/github/wirp13/pildora-16-salvar-la-navidad/blob/main/soluciones/03_soluciones_explicadas.ipynb" target="_blank" rel="noopener">Abrir en Colab</a></article>
+<article class="card"><h3>🎅 Presentación</h3><p>Cada función y sus parámetros explicados, en PPTX editable y PDF.</p><a class="btn rojo" href="presentacion/presentacion_salvar_navidad.pdf">Ver PDF</a> <a class="btn" href="presentacion/presentacion_salvar_navidad.pptx">Descargar PPTX</a></article>
+<article class="card roja"><h3>🎁 Datos</h3><p>19 entregas sucias y la referencia limpia de 17, con 5 marcadas para revisión.</p><a class="btn" href="datos/entregas_sucias.csv">CSV sucio</a> <a class="btn rojo" href="datos/entregas_limpias.csv">CSV limpio</a></article>
+<article class="card dorada"><h3>🧝 Chuleta de funciones</h3><p>Qué hace cada función y qué significa cada parámetro, en una tabla.</p><a class="btn" href="material/chuleta_funciones.md">Abrir chuleta</a></article>
+</div>
+<h2>⏱️ Tiempos de la sesión</h2>
+<table><tr><th>Minutos</th><th>Qué hacemos</th></tr>
+<tr><td>0-3</td><td>Gancho: la misión de salvar la Navidad</td></tr>
+<tr><td>3-13</td><td>Presentación: funciones y parámetros</td></tr>
+<tr><td>13-20</td><td>Academia guiada, todos juntos</td></tr>
+<tr><td>20-35</td><td>Actividad en parejas con pistas y comprobaciones</td></tr>
+<tr><td>35-40</td><td>Puesta en común, debate y cierre</td></tr></table>
+<h2>🧝 Reglas del taller</h2>
+<pre>El original no se toca · primero diagnosticar · no se inventan datos
+lo dudoso se marca · cada decisión se registra · validar antes del trineo 🦌</pre>
+<p>Repositorio completo: <a href="https://github.com/wirp13/pildora-16-salvar-la-navidad">https://github.com/wirp13/pildora-16-salvar-la-navidad</a></p>
+</main><footer>Píldora 16 · Salvar la Navidad 🎄 Datos ficticios creados para la clase</footer></body></html>
